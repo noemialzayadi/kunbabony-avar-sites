@@ -2,11 +2,15 @@
 
 Noémi Alzayadi · Independent Researcher, Copenhagen, Denmark
 
-[Explore the seven sites](sites.geojson) · [Browse the 13 burial records](burials.csv) · [Read Table 6 and Figure 16](Table-6-and-Figure-16.pdf)
+[View the site locations](sites.geojson) · [Browse the 13 burial records](burials.csv) · [Read Table 6 and Figure 16](Table-6-and-Figure-16.pdf)
 
 Where else does the paternal marker label recorded for the man in Kunbábony Grave 1 appear? In the 2022 source table, the researchers list F4205 for A1802 (AC2). Eight other records in this selection carry the same label, at Kunpeszér, Kunszállás and Petőfiszállás.
 
 The dates matter. Kunszállás Graves 32 and 59 share a point on the map and the label F4205. The archaeological chronology places Grave 32 in the middle third of the seventh century and Grave 59 in the second half of the eighth.
+
+## Interactive map
+
+Open index.html in a web browser or visit the deployed GitHub Pages site when available. Choose a numbered point or select a site from the list to see the individual records. The GitHub GeoJSON preview displays the locations separately.
 
 ## Site index
 
@@ -27,7 +31,7 @@ The numbers in the first column correspond to Figure 16. Numbers in brackets cou
 1. Open [Supplementary Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC9042794.1/mmc1.xlsx) and select the Metadata worksheet. Rows 2-26 contain 25 entries, A1801 to A1825.
 2. Keep the 13 entries where column X begins with N1. A1823 is the last entry that qualifies. A1824 has an R1 designation and the Y-chromosome field is blank for A1825.
 3. Read the marker in parentheses once per retained entry. For example, row 3 lists A1802, AC2, Kunbábony, Grave 1 and F4205. The catalogue retains the labels as published in 2022.
-4. Match each row to its site. In the interactive map, select a point to see the sample IDs and source rows. The site numbers run from north to south.
+4. Match each row to its site. The site index above lists each sample ID. The CSV includes the corresponding source rows. The site numbers run from north to south.
 
 ## Reading the files
 

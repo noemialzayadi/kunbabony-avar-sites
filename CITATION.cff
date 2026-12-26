@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+type: dataset
+title: "Kunbábony and six other Avar-period burial sites in Hungary"
+message: "Please cite this catalogue for the selection and map, and Gnecchi-Ruscone et al. (2022), Table S1, for the underlying records."
+authors:
+  - family-names: "Alzayadi"
+    given-names: "Noémi"
+version: "1.0.0"

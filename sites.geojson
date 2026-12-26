@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.96,
+          47.28
+        ]
+      },
+      "properties": {
+        "Site": "Budapest-Csepel-Kavicsbánya",
+        "Figure 16": 1,
+        "Selected records": 1,
+        "Markers (count)": "B219 (1)",
+        "Individuals": "A1801",
+        "Table S1 rows": "2",
+        "Location": "Approximate site area",
+        "marker-color": "#365766"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.24,
+          47.08
+        ]
+      },
+      "properties": {
+        "Site": "Kunpeszér-Felsőpeszéri út",
+        "Figure 16": 2,
+        "Selected records": 4,
+        "Markers (count)": "F4205 (3), F4218 (1)",
+        "Individuals": "A1817, A1820, A1821, A1822",
+        "Table S1 rows": "18, 21, 22, 23",
+        "Location": "Approximate site area",
+        "marker-color": "#365766"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.22,
+          47.02
+        ]
+      },
+      "properties": {
+        "Site": "Kunbábony",
+        "Figure 16": 3,
+        "Selected records": 1,
+        "Markers (count)": "F4205 (1)",
+        "Individuals": "A1802",
+        "Table S1 rows": "3",
+        "Location": "Approximate site area",
+        "marker-color": "#97551f"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.02,
+          46.97
+        ]
+      },
+      "properties": {
+        "Site": "Szalkszentmárton-Táborállás",
+        "Figure 16": 4,
+        "Selected records": 1,
+        "Markers (count)": "M2018 (1)",
+        "Individuals": "A1808",
+        "Table S1 rows": "9",
+        "Location": "Approximate site area",
+        "marker-color": "#365766"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7,
+          46.91
+        ]
+      },
+      "properties": {
+        "Site": "Kecskemét-Sallai út",
+        "Figure 16": 5,
+        "Selected records": 1,
+        "Markers (count)": "Y16310 (1)",
+        "Individuals": "A1823",
+        "Table S1 rows": "24",
+        "Location": "Approximate site area",
+        "marker-color": "#365766"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.74,
+          46.75
+        ]
+      },
+      "properties": {
+        "Site": "Kunszállás-Fülöpjakab",
+        "Figure 16": 6,
+        "Selected records": 4,
+        "Markers (count)": "F4205 (4)",
+        "Individuals": "A1812, A1813, A1814, A1815",
+        "Table S1 rows": "13, 14, 15, 16",
+        "Location": "Approximate site area",
+        "marker-color": "#365766"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.83,
+          46.63
+        ]
+      },
+      "properties": {
+        "Site": "Petőfiszállás",
+        "Figure 16": 7,
+        "Selected records": 1,
+        "Markers (count)": "F4205 (1)",
+        "Individuals": "A1819",
+        "Table S1 rows": "20",
+        "Location": "Approximate site area",
+        "marker-color": "#365766"
+      }
+    }
+  ]
+}
